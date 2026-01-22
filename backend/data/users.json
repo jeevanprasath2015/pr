@@ -1,0 +1,10 @@
+[
+  {
+    "id": "5b51e50b-27a8-479e-bccc-172b951adbca",
+    "username": "jeeva",
+    "email": "jeeva@example.com",
+    "password": "scrypt:32768:8:1$K2ig5gLZz0Vdctrq$33d7ad4a760e75a13e834a5c2ef5cbbc86a7510623a956007e83e5db6dc5f4ec601e43b72b2851cd1c054f7bbefd77dd407d945847704598351c8d2b1dad2058",
+    "is_admin": true,
+    "role": "admin"
+  }
+]
